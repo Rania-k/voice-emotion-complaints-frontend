@@ -1,0 +1,14 @@
+{
+  "name": "voice-emotion-complaints-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static demo of the Voice-Emotion Complaint System UI (Tailwind, Alpine.js, ApexCharts, Chart.js)",
+  "scripts": {
+    "build:css": "tailwindcss -c tailwind.config.js -i src/tailwind.css -o assets/css/tailwind.css --minify",
+    "serve": "python3 -m http.server 8080"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.17"
+  },
+  "license": "MIT"
+}
